@@ -1,0 +1,15 @@
+{
+  "ingreso_mensual": 4200000,
+  "gastos_mensuales": 2600000,
+  "deudas": [
+    { "nombre": "Tarjeta de crédito", "saldo": 5000000, "tasa_ea": 0.28, "cuota": 250000 },
+    { "nombre": "Crédito de libre inversión", "saldo": 12000000, "tasa_ea": 0.22, "cuota": 420000 },
+    { "nombre": "Crédito educativo", "saldo": 9000000, "tasa_ea": 0.09, "cuota": 200000 },
+    { "nombre": "Préstamo de un familiar", "saldo": 1500000, "tasa_mensual": 0, "cuota": 100000 }
+  ],
+  "eventos": [
+    { "mes": 7, "valor": 1300000 },
+    { "mes": 13, "valor": 1300000 },
+    { "mes": 4, "valor": -900000 }
+  ]
+}
